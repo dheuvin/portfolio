@@ -3,7 +3,7 @@ function Skills() {
     { name: "HTML5", level: 95 },
     { name: "CSS3", level: 90 },
     { name: "JavaScript", level: 88 },
-    { name: "React.js", level: 85 },
+    // { name: "React.js", level: 85 },
     { name: "PHP", level: 90 },
     { name: "Laravel", level: 92 },
     { name: "MySQL", level: 88 },
